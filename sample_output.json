@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Excellent collaboration tool",
+    "review_text": "We've been using this product for over a year and it has transformed how our team communicates. The interface is intuitive and the integrations are seamless.",
+    "date": "2024-03-15",
+    "reviewer_name": "Sarah Johnson",
+    "rating": 5.0,
+    "source": "g2"
+  },
+  {
+    "title": "Great features but expensive",
+    "review_text": "The product has all the features we need and works reliably. However, the pricing is quite high compared to competitors. Customer support is responsive.",
+    "date": "2024-02-28",
+    "reviewer_name": "Michael Chen",
+    "rating": 4.0,
+    "source": "g2"
+  },
+  {
+    "title": "Good for small teams",
+    "review_text": "Perfect solution for our startup. Easy to set up and the free tier is generous. Would recommend for small teams looking to improve collaboration.",
+    "date": "2024-01-20",
+    "reviewer_name": "Emily Rodriguez",
+    "rating": 4.5,
+    "source": "g2"
+  }
+]
